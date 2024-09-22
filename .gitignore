@@ -1,7 +1,6 @@
 # Node.js
 node_modules/
 npm-debug.log
-.env
 
 # macOS
 .DS_Store
@@ -11,5 +10,8 @@ logs/
 *.log
 
 # IDE-specific files
-.vscode/
 .idea/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
